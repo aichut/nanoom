@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Admin | NaNoom</title>
+<meta name="description" content="NaNoom booking admin (private).">
+<link rel="canonical" href="https://www.nanoom.life/admin/">
+<meta name="theme-color" content="#FAF6EF">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="NaNoom Korean Cooking Classes">
+<meta property="og:title" content="Admin | NaNoom">
+<meta property="og:description" content="NaNoom booking admin (private).">
+<meta property="og:url" content="https://www.nanoom.life/admin/">
+<meta property="og:image" content="https://www.nanoom.life/assets/img/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="NaNoom Korean Cooking logo beside an overhead view of a Korean table">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Admin | NaNoom">
+<meta name="twitter:description" content="NaNoom booking admin (private).">
+<meta name="twitter:image" content="https://www.nanoom.life/assets/img/og-image.jpg">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="manifest" href="../site.webmanifest">
+<link rel="preload" href="../assets/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<script>(function(d){var c=d.classList;c.remove('no-js');c.add('js')})(document.documentElement)</script>
+<link rel="stylesheet" href="../assets/css/styles.css?v=36">
+<meta name="robots" content="noindex, nofollow">
+<link rel="stylesheet" href="../assets/css/booking.css?v=36">
+<link rel="preload" href="../data/seed.json" as="fetch" crossorigin>
+</head>
+<body class="adm-body">
+<!-- ======================================================================================
+     LOCAL PLACEHOLDER ADMIN. The login below is checked in the browser only (see assets/js/admin.js)
+     and protects nothing: anyone can read the credentials or set the session flag. It exists so the
+     dashboard can be built and demoed. REPLACE WITH REAL SERVER-SIDE AUTHENTICATION BEFORE DEPLOY.
+     ====================================================================================== -->
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="adm-top">
+  <div class="adm-top__inner">
+    <a class="brand" href="../"><img src="../assets/img/logo-mark.webp" width="252" height="160" alt="" class="brand__mark"><span class="brand__text"><span class="brand__name">NaNoom</span> <span class="brand__sub">Admin</span></span></a>
+    <div class="adm-top__right"><a class="adm-link" href="../booking/"><span class="adm-link__x">View&nbsp;</span>booking<span class="adm-link__x">&nbsp;page</span></a><button class="btn btn--ghost btn--sm" type="button" id="adm-logout" hidden><span>Log out</span></button></div>
+  </div>
+</header>
+<main id="main" class="adm" data-root="../">
+  <p class="sr-only" id="adm-live" role="status" aria-live="polite"></p>
+
+  <section class="adm-login" id="adm-login" aria-labelledby="login-h">
+    <div class="adm-login__card">
+      <p class="eyebrow">Staff only</p>
+      <h1 class="adm-login__h" id="login-h">Sign in</h1>
+      <p class="adm-login__note">Local preview only. This login is a placeholder and must be replaced with real authentication before the site is deployed.</p>
+      <form class="form" id="login-form" novalidate>
+        <div class="form__fields adm-login__fields">
+          <div class="field"><label for="adm-user">Username</label><input type="text" id="adm-user" name="user" autocomplete="username" autocapitalize="off" spellcheck="false"></div>
+          <div class="field"><label for="adm-pass">Password</label><input type="password" id="adm-pass" name="pass" autocomplete="current-password"></div>
+        </div>
+        <p class="form__status" id="login-error" role="alert" hidden>That username or password is not right.</p>
+        <div class="bk-nav"><button class="btn btn--primary btn--lg" type="submit"><span>Sign in</span><svg class="arrow" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div>
+      </form>
+    </div>
+  </section>
+
+  <div class="adm-app container" id="adm-app" hidden>
+    <div class="adm-head">
+      <h1 class="adm-h1">Bookings dashboard</h1>
+      <p class="adm-banner" role="note" title="Demo data lives in this browser only (localStorage). The admin login is a local placeholder.">Demo data, this browser only. Login is a placeholder.</p>
+      <div class="adm-actions">
+        <button class="btn btn--primary btn--sm" type="button" id="adm-add"><span>Add session</span></button>
+        <details class="adm-more" id="adm-more">
+          <summary class="btn btn--ghost btn--sm"><span>More</span></summary>
+          <div class="adm-more__menu">
+            <button class="adm-more__item" type="button" id="adm-csv">Export bookings (CSV)</button>
+            <button class="adm-more__item" type="button" id="adm-reset">Reset demo data</button>
+          </div>
+        </details>
+      </div>
+    </div>
+    <dl class="adm-stats" id="adm-stats"></dl>
+
+    <div class="adm-main" data-view="list" id="adm-main">
+    <div class="adm-bar">
+      <div class="adm-views" role="group" aria-label="View">
+        <button class="chip is-active" type="button" data-view="list" aria-pressed="true">List</button>
+        <button class="chip" type="button" data-view="cal" aria-pressed="false">Calendar</button>
+      </div>
+      <div class="adm-filters">
+        <div class="field"><label for="adm-class">Class</label><select id="adm-class"><option value="">All classes</option></select></div>
+        <label class="bk-check adm-past"><input type="checkbox" id="adm-past"><span>Show past sessions</span></label>
+      </div>
+    </div>
+
+    <div id="adm-cal">
+      <div class="bk-cal adm-cal">
+        <div class="bk-cal__head">
+          <button class="bk-cal__nav" type="button" id="adm-prev" aria-label="Previous month"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M15 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <h2 class="bk-cal__title" id="adm-month" aria-live="polite"></h2>
+          <button class="bk-cal__nav" type="button" id="adm-next" aria-label="Next month"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path d="M9 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        </div>
+        <table class="bk-cal__grid" aria-labelledby="adm-month"><thead><tr><th scope="col" abbr="Sunday"><span aria-hidden="true">S</span></th><th scope="col" abbr="Monday"><span aria-hidden="true">M</span></th><th scope="col" abbr="Tuesday"><span aria-hidden="true">T</span></th><th scope="col" abbr="Wednesday"><span aria-hidden="true">W</span></th><th scope="col" abbr="Thursday"><span aria-hidden="true">T</span></th><th scope="col" abbr="Friday"><span aria-hidden="true">F</span></th><th scope="col" abbr="Saturday"><span aria-hidden="true">S</span></th></tr></thead><tbody id="adm-days"></tbody></table>
+        <p class="bk-cal__legend">Number under a day = guests booked. Select a day to filter the list. <button class="adm-link" type="button" id="adm-clear-day" hidden>Show all days</button></p>
+      </div>
+    </div>
+
+    <section class="adm-listpanel" aria-labelledby="adm-list-h">
+      <h2 class="adm-h2" id="adm-list-h">Sessions</h2>
+      <div id="adm-list" class="adm-list"></div>
+    </section>
+    </div>
+  </div>
+</main>
+
+<dialog class="modal bk-dialog" id="adm-session-dialog" aria-labelledby="sd-h">
+  <form class="bk-dialog__inner" id="sd-form" method="dialog" novalidate>
+    <h2 class="bk-dialog__h" id="sd-h">Add session</h2>
+    <div class="form__fields">
+      <div class="field field--wide"><label for="sd-class">Class</label><select id="sd-class" name="classSlug"></select><span class="field__error" id="sd-class-error" role="alert"></span></div>
+      <div class="field"><label for="sd-date">Date</label><input type="date" id="sd-date" name="date"><span class="field__error" id="sd-date-error" role="alert"></span></div>
+      <div class="field"><label for="sd-time">Start time (Pacific)</label><input type="time" id="sd-time" name="time" step="900"><span class="field__error" id="sd-time-error" role="alert"></span></div>
+      <div class="field"><label for="sd-cap">Capacity</label><input type="number" id="sd-cap" name="capacity" min="1" max="40" step="1" inputmode="numeric"><span class="field__hint" id="sd-cap-hint"></span><span class="field__error" id="sd-cap-error" role="alert"></span></div>
+    </div>
+    <div class="bk-dialog__actions"><button class="btn btn--ghost" type="button" id="sd-cancel"><span>Close</span></button><button class="btn btn--primary" type="submit"><span>Save session</span></button></div>
+  </form>
+</dialog>
+<dialog class="modal bk-dialog" id="adm-confirm" aria-labelledby="cf-h">
+  <form method="dialog" class="bk-dialog__inner">
+    <h2 class="bk-dialog__h" id="cf-h">Are you sure?</h2>
+    <p id="cf-text"></p>
+    <div class="bk-dialog__actions"><button class="btn btn--ghost" value="no"><span>Go back</span></button><button class="btn btn--primary" value="yes" id="cf-yes"><span>Confirm</span></button></div>
+  </form>
+</dialog>
+<script src="../assets/js/bk-util.js?v=36" defer></script>
+<script src="../assets/js/store.js?v=36" defer></script>
+<script src="../assets/js/admin.js?v=36" defer></script>
+</body>
+</html>

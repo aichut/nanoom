@@ -1,0 +1,448 @@
+{
+ "class-authentic-kimchi-making": [
+  {
+   "w": 400,
+   "h": 300,
+   "file": "class-authentic-kimchi-making-400.webp"
+  },
+  {
+   "w": 800,
+   "h": 600,
+   "file": "class-authentic-kimchi-making-800.webp"
+  }
+ ],
+ "class-banchan": [
+  {
+   "w": 400,
+   "h": 300,
+   "file": "class-banchan-400.webp"
+  },
+  {
+   "w": 800,
+   "h": 600,
+   "file": "class-banchan-800.webp"
+  }
+ ],
+ "class-bibimbap": [
+  {
+   "w": 400,
+   "h": 300,
+   "file": "class-bibimbap-400.webp"
+  },
+  {
+   "w": 800,
+   "h": 600,
+   "file": "class-bibimbap-800.webp"
+  }
+ ],
+ "class-bossam": [
+  {
+   "w": 400,
+   "h": 300,
+   "file": "class-bossam-400.webp"
+  },
+  {
+   "w": 720,
+   "h": 540,
+   "file": "class-bossam-720.webp"
+  }
+ ],
+ "class-budae": [
+  {
+   "w": 400,
+   "h": 300,
+   "file": "class-budae-400.webp"
+  },
+  {
+   "w": 800,
+   "h": 600,
+   "file": "class-budae-800.webp"
+  }
+ ],
+ "class-bulgogi": [
+  {
+   "w": 400,
+   "h": 300,
+   "file": "class-bulgogi-400.webp"
+  }
+ ],
+ "class-dakgalbi": [
+  {
+   "w": 400,
+   "h": 300,
+   "file": "class-dakgalbi-400.webp"
+  },
+  {
+   "w": 568,
+   "h": 426,
+   "file": "class-dakgalbi-568.webp"
+  }
+ ],
+ "class-fresh-kimchi": [
+  {
+   "w": 225,
+   "h": 169,
+   "file": "class-fresh-kimchi-225.webp"
+  }
+ ],
+ "class-gamjatang": [
+  {
+   "w": 400,
+   "h": 300,
+   "file": "class-gamjatang-400.webp"
+  },
+  {
+   "w": 800,
+   "h": 600,
+   "file": "class-gamjatang-800.webp"
+  }
+ ],
+ "class-ginseng": [
+  {
+   "w": 400,
+   "h": 300,
+   "file": "class-ginseng-400.webp"
+  },
+  {
+   "w": 800,
+   "h": 600,
+   "file": "class-ginseng-800.webp"
+  }
+ ],
+ "class-gochujang": [
+  {
+   "w": 400,
+   "h": 300,
+   "file": "class-gochujang-400.webp"
+  },
+  {
+   "w": 800,
+   "h": 600,
+   "file": "class-gochujang-800.webp"
+  }
+ ],
+ "class-healing": [
+  {
+   "w": 400,
+   "h": 300,
+   "file": "class-healing-400.webp"
+  },
+  {
+   "w": 800,
+   "h": 600,
+   "file": "class-healing-800.webp"
+  }
+ ],
+ "class-japchae": [
+  {
+   "w": 400,
+   "h": 300,
+   "file": "class-japchae-400.webp"
+  },
+  {
+   "w": 668,
+   "h": 501,
+   "file": "class-japchae-668.webp"
+  }
+ ],
+ "class-jjajangmyeon": [
+  {
+   "w": 400,
+   "h": 300,
+   "file": "class-jjajangmyeon-400.webp"
+  },
+  {
+   "w": 467,
+   "h": 350,
+   "file": "class-jjajangmyeon-467.webp"
+  }
+ ],
+ "class-kimbap": [
+  {
+   "w": 400,
+   "h": 300,
+   "file": "class-kimbap-400.webp"
+  },
+  {
+   "w": 600,
+   "h": 450,
+   "file": "class-kimbap-600.webp"
+  }
+ ],
+ "class-mandu": [
+  {
+   "w": 400,
+   "h": 300,
+   "file": "class-mandu-400.webp"
+  },
+  {
+   "w": 800,
+   "h": 600,
+   "file": "class-mandu-800.webp"
+  }
+ ],
+ "class-meatjun": [
+  {
+   "w": 400,
+   "h": 300,
+   "file": "class-meatjun-400.webp"
+  },
+  {
+   "w": 800,
+   "h": 600,
+   "file": "class-meatjun-800.webp"
+  }
+ ],
+ "class-radish": [
+  {
+   "w": 400,
+   "h": 300,
+   "file": "class-radish-400.webp"
+  },
+  {
+   "w": 800,
+   "h": 600,
+   "file": "class-radish-800.webp"
+  }
+ ],
+ "class-ricecake-soup": [
+  {
+   "w": 400,
+   "h": 300,
+   "file": "class-ricecake-soup-400.webp"
+  },
+  {
+   "w": 627,
+   "h": 470,
+   "file": "class-ricecake-soup-627.webp"
+  }
+ ],
+ "class-ricewine": [
+  {
+   "w": 400,
+   "h": 300,
+   "file": "class-ricewine-400.webp"
+  },
+  {
+   "w": 800,
+   "h": 600,
+   "file": "class-ricewine-800.webp"
+  }
+ ],
+ "class-seafood-pancake": [
+  {
+   "w": 400,
+   "h": 300,
+   "file": "class-seafood-pancake-400.webp"
+  },
+  {
+   "w": 580,
+   "h": 435,
+   "file": "class-seafood-pancake-580.webp"
+  }
+ ],
+ "class-shortribs": [
+  {
+   "w": 224,
+   "h": 168,
+   "file": "class-shortribs-224.webp"
+  }
+ ],
+ "class-spicy-noodles": [
+  {
+   "w": 400,
+   "h": 300,
+   "file": "class-spicy-noodles-400.webp"
+  },
+  {
+   "w": 800,
+   "h": 600,
+   "file": "class-spicy-noodles-800.webp"
+  }
+ ],
+ "class-spicy-pork": [
+  {
+   "w": 225,
+   "h": 169,
+   "file": "class-spicy-pork-225.webp"
+  }
+ ],
+ "class-street": [
+  {
+   "w": 400,
+   "h": 300,
+   "file": "class-street-400.webp"
+  },
+  {
+   "w": 525,
+   "h": 394,
+   "file": "class-street-525.webp"
+  }
+ ],
+ "class-sundubu": [
+  {
+   "w": 400,
+   "h": 300,
+   "file": "class-sundubu-400.webp"
+  },
+  {
+   "w": 500,
+   "h": 375,
+   "file": "class-sundubu-500.webp"
+  }
+ ],
+ "class-taste-talk": [
+  {
+   "w": 400,
+   "h": 300,
+   "file": "class-taste-talk-400.webp"
+  },
+  {
+   "w": 800,
+   "h": 600,
+   "file": "class-taste-talk-800.webp"
+  }
+ ],
+ "class-tteokgalbi": [
+  {
+   "w": 400,
+   "h": 300,
+   "file": "class-tteokgalbi-400.webp"
+  },
+  {
+   "w": 800,
+   "h": 600,
+   "file": "class-tteokgalbi-800.webp"
+  }
+ ],
+ "hero": [
+  {
+   "w": 640,
+   "h": 400,
+   "file": "hero-640.webp"
+  },
+  {
+   "w": 1280,
+   "h": 800,
+   "file": "hero-1280.webp"
+  },
+  {
+   "w": 1920,
+   "h": 1200,
+   "file": "hero-1920.webp"
+  }
+ ],
+ "hero-tall": [
+  {
+   "w": 480,
+   "h": 600,
+   "file": "hero-tall-480.webp"
+  },
+  {
+   "w": 800,
+   "h": 1000,
+   "file": "hero-tall-800.webp"
+  },
+  {
+   "w": 1200,
+   "h": 1500,
+   "file": "hero-tall-1200.webp"
+  }
+ ],
+ "ingredients": [
+  {
+   "w": 480,
+   "h": 600,
+   "file": "ingredients-480.webp"
+  },
+  {
+   "w": 960,
+   "h": 1200,
+   "file": "ingredients-960.webp"
+  }
+ ],
+ "dancheong": [
+  {
+   "w": 640,
+   "h": 274,
+   "file": "dancheong-640.webp"
+  },
+  {
+   "w": 1280,
+   "h": 548,
+   "file": "dancheong-1280.webp"
+  },
+  {
+   "w": 1690,
+   "h": 724,
+   "file": "dancheong-1690.webp"
+  }
+ ],
+ "giftcard": [
+  {
+   "w": 640,
+   "h": 427,
+   "file": "giftcard-640.webp"
+  },
+  {
+   "w": 1280,
+   "h": 853,
+   "file": "giftcard-1280.webp"
+  }
+ ],
+ "kay": [
+  {
+   "w": 320,
+   "h": 320,
+   "file": "kay-320.webp"
+  },
+  {
+   "w": 640,
+   "h": 640,
+   "file": "kay-640.webp"
+  }
+ ],
+ "hyoung": [
+  {
+   "w": 320,
+   "h": 320,
+   "file": "hyoung-320.webp"
+  },
+  {
+   "w": 640,
+   "h": 640,
+   "file": "hyoung-640.webp"
+  }
+ ],
+ "how-cook": [
+  {
+   "w": 480,
+   "h": 600,
+   "file": "how-cook-480.webp"
+  },
+  {
+   "w": 960,
+   "h": 1200,
+   "file": "how-cook-960.webp"
+  }
+ ],
+ "how-share": [
+  {
+   "w": 480,
+   "h": 600,
+   "file": "how-share-480.webp"
+  },
+  {
+   "w": 960,
+   "h": 1200,
+   "file": "how-share-960.webp"
+  }
+ ],
+ "logo-mark": [
+  {
+   "w": 252,
+   "h": 160,
+   "file": "logo-mark.webp"
+  }
+ ]
+}

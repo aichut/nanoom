@@ -1,0 +1,54 @@
+# NaNoom redirects (Netlify / Cloudflare Pages "_redirects" format).
+# Old Wix URLs -> sections of the new one-page site. See docs/REDIRECTS.md.
+# Rules are matched top to bottom; the first match wins.
+
+# --- main pages
+/about-1                      /#about        301
+/why-nanoom                   /#about        301
+/book-online                  /#classes      301
+/services-3                   /#classes      301
+/product                      /#classes      301
+/courses-1                    /#classes      301
+/class-schedule-1             /#dates        301
+/calendar                     /#dates        301
+/corporate-events             /#events       301
+/copy-of-corporate-events     /#events       301
+/catering-menu                /#events       301
+/faqs                         /#faq          301
+/contact                      /#contact      301
+/copy-of-contact              /#contact      301
+/policy                       /policy/       301
+/home                         /              301
+/copy-of-home                 /              301
+
+# --- class detail pages (28) and expired event pages (40)
+/service-page/*               /#classes      301
+/event-details-registration/* /#classes      301
+
+# --- retired shop, loyalty and stub pages
+/food                         /              301
+/vegetarian-and-vegan-foods   /              301
+/health-packs                 /              301
+/teas-herbs                   /              301
+/tincture                     /              301
+/shop                         /              301
+/shop-1                       /              301
+/product-page/*               /              301
+/bright-eyes-tea              /              301
+/copy-of-bright-eyes-tea      /              301
+/copy-of-organic-red-sage-tea /              301
+/copy-of-soothing-throat      /              301
+/loyalty                      /              301
+/pricing-plans/*              /              301
+/members                      /              301
+/paywall                      /              301
+/payment-request-page         /              301
+
+# --- class booking is now local (/booking/); old Wix deep links keep the same slugs.
+/booking-calendar/*           /booking/?class=:splat 301
+
+# --- gift cards and cart stay on Wix.
+# Only enable these if this static site takes over www.nanoom.life and the Wix site
+# moves to a subdomain (example: book.nanoom.life). Also update BOOK in tools/build.py.
+# /gift-card                  https://book.nanoom.life/gift-card                   301
+# /cart-page                  https://book.nanoom.life/cart-page                   301

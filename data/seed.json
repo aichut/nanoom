@@ -1,0 +1,2094 @@
+{
+ "generated": "2026-12-04",
+ "note": "Demo data written by tools/build_booking.py. Dates are relative to the build day. Re-run python tools/build.py to refresh.",
+ "settings": {
+  "timezone": "America/Los_Angeles",
+  "timezoneLabel": "Pacific Time",
+  "cutoffMinutes": 120,
+  "maxGuests": 10,
+  "defaultCapacity": 10,
+  "durationMin": 120,
+  "address": "3908 Aurora Ave N, Seattle, WA 98103",
+  "phone": "(206) 898-0738",
+  "email": "NaNoomSeattle@gmail.com",
+  "cancelDaysBefore": 7
+ },
+ "classes": [
+  {
+   "slug": "authentic-kimchi-making",
+   "name": "Authentic Kimchi Making",
+   "category": "kimchi",
+   "categoryLabel": "Kimchi & fermentation",
+   "price": 125,
+   "durationMin": 120,
+   "bookable": true,
+   "tagline": "Master the art of the ferment. From garden to jar, the traditional way.",
+   "cook": "Napa cabbage kimchi, made the traditional way. Take home 1–2 lbs.",
+   "summary": "Want to make fresh kimchi that is full of nutrients and a great source of probiotics on your own? Come join us to experience true Korean flavors and the stories behind them. Dr. Kay and her talented team will lead you through an exploration of Korean cuisine in a unique and fascinating way.",
+   "bullets": [
+    "Vegetarian, vegan, fresh, organic ingredients",
+    "Learn healing properties and nutritional values",
+    "Hands-on cooking lesson and easy-to-follow recipe",
+    "Take home 1–2 lbs of your own freshly made kimchi",
+    "Limited to 10 students for in-person classes"
+   ],
+   "alt": "Wicker basket of kimchi ingredients: napa cabbage, Korean pear, daikon, ginger, chilies and seasonings",
+   "images": [
+    {
+     "w": 400,
+     "h": 300,
+     "src": "assets/img/class-authentic-kimchi-making-400.webp"
+    },
+    {
+     "w": 800,
+     "h": 600,
+     "src": "assets/img/class-authentic-kimchi-making-800.webp"
+    }
+   ]
+  },
+  {
+   "slug": "bossam-7-spiced-pork-fresh-kimchi-1",
+   "name": "Bossam (7-Spice Pork) & Fresh Kimchi",
+   "category": "bbq",
+   "categoryLabel": "BBQ & meat",
+   "price": 145,
+   "durationMin": 120,
+   "bookable": true,
+   "tagline": "Tender pork belly meets crisp greens. The ultimate Korean wrap experience.",
+   "cook": "7-spice pork belly bossam with fresh radish kimchi and dipping sauces.",
+   "summary": "This popular Korean anju dish is considered Korean soul food. Experience the authentic pork dish prepared with our special 7 spices, accompanied by fresh radish kimchi to perfectly balance the flavors.",
+   "bullets": [],
+   "alt": "Bossam platter of sliced pork with napa cabbage, radish kimchi and dipping sauces on a woven tray",
+   "images": [
+    {
+     "w": 400,
+     "h": 300,
+     "src": "assets/img/class-bossam-400.webp"
+    },
+    {
+     "w": 720,
+     "h": 540,
+     "src": "assets/img/class-bossam-720.webp"
+    }
+   ]
+  },
+  {
+   "slug": "budae-jjigae-aka-army-soup",
+   "name": "Budae Jjigae (Army Stew)",
+   "category": "soups",
+   "categoryLabel": "Soups & stews",
+   "price": 125,
+   "durationMin": 120,
+   "bookable": true,
+   "tagline": "A savory, smoky fusion. The ultimate Korean comfort “army stew.”",
+   "cook": "Budae jjigae army stew with ramen, sausage and beans.",
+   "summary": "This fusion Korean food is more popular than ever. The mixture of western and eastern flavors and ingredients is irresistible! Experience modern Korean culinary life. It’s always about health, community and life.",
+   "bullets": [
+    "Vegan/vegetarian option available",
+    "Spice level adjustable"
+   ],
+   "alt": "Budae jjigae army stew with ramen noodles, sausage and beans simmering in a wide pan",
+   "images": [
+    {
+     "w": 400,
+     "h": 300,
+     "src": "assets/img/class-budae-400.webp"
+    },
+    {
+     "w": 800,
+     "h": 600,
+     "src": "assets/img/class-budae-800.webp"
+    }
+   ]
+  },
+  {
+   "slug": "bulgogi-korean-bbq-beef-1",
+   "name": "Bulgogi (Korean BBQ Beef)",
+   "category": "bbq",
+   "categoryLabel": "BBQ & meat",
+   "price": 145,
+   "durationMin": 120,
+   "bookable": true,
+   "tagline": "Sizzle and savor. Master the secret marinade of Korea’s favorite BBQ beef.",
+   "cook": "Marinated bulgogi beef, grilled and served in lettuce wraps.",
+   "summary": "Join us and learn from expert instructors how to make authentic Korean BBQ beef, bulgogi. Our classes offer a unique culinary experience inspired by Korean food culture, blending tradition, Asian medicine and modern science. Perfect your bulgogi recipe and impress your friends and family with your newfound skills.",
+   "bullets": [],
+   "alt": "Bulgogi beef grilling on a wire rack surrounded by lettuce wraps and side dishes",
+   "images": [
+    {
+     "w": 400,
+     "h": 300,
+     "src": "assets/img/class-bulgogi-400.webp"
+    }
+   ]
+  },
+  {
+   "slug": "dakgalbi-korean-bbq-chicken",
+   "name": "Dakgalbi (Korean BBQ Chicken)",
+   "category": "bbq",
+   "categoryLabel": "BBQ & meat",
+   "price": 145,
+   "durationMin": 120,
+   "bookable": true,
+   "tagline": "Sizzling spicy chicken. A one-pan masterpiece of heat and flavor.",
+   "cook": "Spicy dakgalbi chicken with vegetables and melted cheese.",
+   "summary": "Dakgalbi, Korean BBQ chicken, is one of the most popular dining picks among Koreans and tourists in Korea. The sweet, spicy, tender, crispy and juicy mixture of chicken, vegetables and cheese is truly irresistible! We will share the secrets of those popular restaurants’ recipes, so you can create this delicious Korean dish whenever you want to.",
+   "bullets": [],
+   "alt": "Dakgalbi spicy chicken with a stripe of melted cheese in a round pan",
+   "images": [
+    {
+     "w": 400,
+     "h": 300,
+     "src": "assets/img/class-dakgalbi-400.webp"
+    },
+    {
+     "w": 568,
+     "h": 426,
+     "src": "assets/img/class-dakgalbi-568.webp"
+    }
+   ]
+  },
+  {
+   "slug": "gamjatang-pork-ribs-and-potato-soup",
+   "name": "GamJaTang (Pork Ribs & Potato Soup)",
+   "category": "soups",
+   "categoryLabel": "Soups & stews",
+   "price": 145,
+   "durationMin": 120,
+   "bookable": true,
+   "tagline": "Simmer the soul: master the art of authentic gamjatang.",
+   "cook": "Gamjatang pork rib and potato stew, plus “bonus” fried rice.",
+   "summary": "Warm, soul-satisfying and deeply flavorful: master the art of gamjatang, Korea’s famous “pork spine stew.”",
+   "bullets": [
+    "The secret to clean broth: professional parboiling and meat preparation",
+    "Texture and taste: using siraegi (dried greens) and perilla seeds for authentic flavor",
+    "The finale: learning to make the perfect “bonus” fried rice with the leftover savory broth"
+   ],
+   "alt": "Gamjatang pork rib and potato stew in a cream-colored pot topped with perilla leaves",
+   "images": [
+    {
+     "w": 400,
+     "h": 300,
+     "src": "assets/img/class-gamjatang-400.webp"
+    },
+    {
+     "w": 800,
+     "h": 600,
+     "src": "assets/img/class-gamjatang-800.webp"
+    }
+   ]
+  },
+  {
+   "slug": "ginseng-chicken-soup-cucumber-kimchi",
+   "name": "Ginseng Chicken Soup & Cucumber Kimchi",
+   "category": "soups",
+   "categoryLabel": "Soups & stews",
+   "price": 165,
+   "durationMin": 120,
+   "bookable": true,
+   "tagline": "The art of the healing bowl: a samgyetang masterclass. Warm up with soup, cool down with kimchi.",
+   "cook": "Samgyetang ginseng chicken soup and spicy cucumber kimchi.",
+   "summary": "Join us for the famous Korean dish ginseng chicken soup, accompanied by cucumber kimchi. This popular energy-boosting dish is a perfect example of food as medicine. Ginseng and other herbs like garlic, ginger, dates and green onion go so well with chicken to tonify qi (vital energy).",
+   "bullets": [],
+   "alt": "Samgyetang ginseng chicken soup in a clay pot with cucumber kimchi alongside",
+   "images": [
+    {
+     "w": 400,
+     "h": 300,
+     "src": "assets/img/class-ginseng-400.webp"
+    },
+    {
+     "w": 800,
+     "h": 600,
+     "src": "assets/img/class-ginseng-800.webp"
+    }
+   ]
+  },
+  {
+   "slug": "healing-korean-food-and-tea",
+   "name": "Healing Korean Food and Tea",
+   "category": "drinks",
+   "categoryLabel": "Drinks & tea",
+   "price": 125,
+   "durationMin": 120,
+   "bookable": true,
+   "tagline": "Eat for wellness. Discover the medicinal power of Korean food, including temple food.",
+   "cook": "Seasonal healing dishes with fermented foods, and herbal tea.",
+   "summary": "Discover the nourishing power of traditional Korean cuisine in this hands-on cooking class focused on healing and wellness. Learn to prepare time-honored dishes using seasonal ingredients, fermented foods and herbal elements that support digestion, immunity and overall balance. Rooted in holistic principles, this class offers more than recipes: it’s a journey into food as medicine. Perfect for anyone seeking to bring harmony to body and spirit through the art of Korean cooking.",
+   "bullets": [],
+   "alt": "Low wooden table set with a vegetable rice bowl, small side dishes and a teapot beside a garden view",
+   "images": [
+    {
+     "w": 400,
+     "h": 300,
+     "src": "assets/img/class-healing-400.webp"
+    },
+    {
+     "w": 800,
+     "h": 600,
+     "src": "assets/img/class-healing-800.webp"
+    }
+   ]
+  },
+  {
+   "slug": "homemade-gochujang-korean-chili-paste",
+   "name": "Homemade Gochujang (Korean Chili Paste)",
+   "category": "kimchi",
+   "categoryLabel": "Kimchi & fermentation",
+   "price": 145,
+   "durationMin": 120,
+   "bookable": true,
+   "tagline": "Ferment your own fire. Craft authentic Korean chili paste at home and learn to make gochujang jjigae.",
+   "cook": "Gochujang chili paste, beef gochujang and tteokbokki.",
+   "summary": "Great Korean food comes from great Korean sauces! This class is part of our fermentation series on Korean fermented bean sauces.",
+   "bullets": [],
+   "alt": "Bowl of deep red gochujang chili paste in front of a Korean earthenware jar",
+   "images": [
+    {
+     "w": 400,
+     "h": 300,
+     "src": "assets/img/class-gochujang-400.webp"
+    },
+    {
+     "w": 800,
+     "h": 600,
+     "src": "assets/img/class-gochujang-800.webp"
+    }
+   ]
+  },
+  {
+   "slug": "homemade-rice-wine-kimchi-pancake",
+   "name": "Homemade Rice Wine & Kimchi Pancake",
+   "category": "drinks",
+   "categoryLabel": "Drinks & tea",
+   "price": 145,
+   "durationMin": 120,
+   "bookable": true,
+   "tagline": "Traditional makgeolli brewing. From rice to glass, the ancient way.",
+   "cook": "Makgeolli rice wine to brew, and kimchi pancakes to eat.",
+   "summary": "Makgeolli, traditional Korean rice wine, is a popular drink among Koreans. Learn how to make this historical natural wine, packed with natural probiotics and rich flavors, from scratch!",
+   "bullets": [],
+   "alt": "Earthenware jar with a bowl and bottle of milky makgeolli rice wine and a plate of kimchi pancakes",
+   "images": [
+    {
+     "w": 400,
+     "h": 300,
+     "src": "assets/img/class-ricewine-400.webp"
+    },
+    {
+     "w": 800,
+     "h": 600,
+     "src": "assets/img/class-ricewine-800.webp"
+    }
+   ]
+  },
+  {
+   "slug": "japchae-korean-glass-noodles",
+   "name": "JapChae (Korean Glass Noodles)",
+   "category": "noodles",
+   "categoryLabel": "Noodles & rice",
+   "price": 125,
+   "durationMin": 120,
+   "bookable": true,
+   "tagline": "Tantalize your taste buds with the perfect balance of glass noodles and color.",
+   "cook": "Japchae glass noodles tossed with colorful vegetables.",
+   "summary": "Learn how to make one of the most popular Korean foods of all time. Organic ingredients, gluten free, colorful vegetables and sweet-savory flavor, all created by you!",
+   "bullets": [
+    "Vegan/vegetarian option available"
+   ],
+   "alt": "Japchae glass noodles tossed with colorful vegetables in a dark bowl",
+   "images": [
+    {
+     "w": 400,
+     "h": 300,
+     "src": "assets/img/class-japchae-400.webp"
+    },
+    {
+     "w": 668,
+     "h": 501,
+     "src": "assets/img/class-japchae-668.webp"
+    }
+   ]
+  },
+  {
+   "slug": "kimbap-spicy-rice-cake-skewer",
+   "name": "Kimbap & Spicy Rice Cake Skewer",
+   "category": "noodles",
+   "categoryLabel": "Noodles & rice",
+   "price": 125,
+   "durationMin": 120,
+   "bookable": true,
+   "tagline": "Roll like a pro! Craft the ultimate Korean picnic classic, one slice at a time.",
+   "cook": "Kimbap rice rolls and sweet-and-spicy rice cake skewers.",
+   "summary": "Let’s make Korean rice rolls (gimbap or kimbap) and rice cake skewers with sweet and spicy sauce. What a fun way to eat rice and rice cake!",
+   "bullets": [],
+   "alt": "Sliced kimbap rice rolls arranged on a white plate",
+   "images": [
+    {
+     "w": 400,
+     "h": 300,
+     "src": "assets/img/class-kimbap-400.webp"
+    },
+    {
+     "w": 600,
+     "h": 450,
+     "src": "assets/img/class-kimbap-600.webp"
+    }
+   ]
+  },
+  {
+   "slug": "mandu-korean-potstickers",
+   "name": "Mandu (Korean Potstickers)",
+   "category": "banchan",
+   "categoryLabel": "Banchan & small plates",
+   "price": 125,
+   "durationMin": 120,
+   "bookable": true,
+   "tagline": "Fold, steam, and savor. Create juicy, handcrafted dumplings from scratch.",
+   "cook": "Hand-folded mandu dumplings, steamed or pan-fried.",
+   "summary": "Come and learn how to make Korean dumplings called mandu. Mandu can be steamed, fried or boiled. The dumplings can also be used to make a soup called mandu-guk (만둣국).",
+   "bullets": [
+    "Organic ingredients",
+    "Vegan/vegetarian option available"
+   ],
+   "alt": "Golden pan-fried mandu dumplings resting on a green leaf",
+   "images": [
+    {
+     "w": 400,
+     "h": 300,
+     "src": "assets/img/class-mandu-400.webp"
+    },
+    {
+     "w": 800,
+     "h": 600,
+     "src": "assets/img/class-mandu-800.webp"
+    }
+   ]
+  },
+  {
+   "slug": "rice-cakes-soup",
+   "name": "Rice Cakes Soup (Tteokguk)",
+   "category": "soups",
+   "categoryLabel": "Soups & stews",
+   "price": 125,
+   "durationMin": 120,
+   "bookable": true,
+   "tagline": "Korean rice cake soup, aka tteokguk: a savory New Year’s Day tradition.",
+   "cook": "Tteokguk rice cake soup with a bone, mushroom and kelp broth.",
+   "summary": "Learn to make traditional rice cake soup with Nanoom. This gluten-free soup is not only a popular choice for dining out; it is also a dish that symbolizes fortune, wellbeing and prosperity when eaten on New Year’s Day. Our recipe uses a rich broth made from bone, mushroom and kelp, balanced with garlic, ginger, onion and radish. Join our class and discover how to make this delicious soup that is perfect for any occasion.",
+   "bullets": [],
+   "alt": "Tteokguk rice cake soup garnished with egg, scallion and seaweed in a white bowl",
+   "images": [
+    {
+     "w": 400,
+     "h": 300,
+     "src": "assets/img/class-ricecake-soup-400.webp"
+    },
+    {
+     "w": 627,
+     "h": 470,
+     "src": "assets/img/class-ricecake-soup-627.webp"
+    }
+   ]
+  },
+  {
+   "slug": "seafood-pancake-making",
+   "name": "Seafood Pancake (Haemul Pajeon)",
+   "category": "banchan",
+   "categoryLabel": "Banchan & small plates",
+   "price": 125,
+   "durationMin": 120,
+   "bookable": true,
+   "tagline": "Crispy, golden, and loaded. Master the savory haemul pajeon.",
+   "cook": "Crispy haemul pajeon seafood and scallion pancake.",
+   "summary": "Learn the art of Korean seafood pancakes with Nanoom. These savory pancakes are a staple at social gatherings and are loved for their crispy exterior and moist, flavorful interior. Our expert instructors will guide you through making the perfect batter and seasoning, so you leave the class with a new skill to impress your friends and family.",
+   "bullets": [],
+   "alt": "Golden Korean seafood and scallion pancake on a bamboo mat",
+   "images": [
+    {
+     "w": 400,
+     "h": 300,
+     "src": "assets/img/class-seafood-pancake-400.webp"
+    },
+    {
+     "w": 580,
+     "h": 435,
+     "src": "assets/img/class-seafood-pancake-580.webp"
+    }
+   ]
+  },
+  {
+   "slug": "sundubu-jjigae-making-soft-tofu-soup",
+   "name": "Sundubu Jjigae (Soft Tofu Soup)",
+   "category": "soups",
+   "categoryLabel": "Soups & stews",
+   "price": 125,
+   "durationMin": 120,
+   "bookable": true,
+   "tagline": "Silky tofu and spicy broth. Master this bubbling, heartwarming stew.",
+   "cook": "Sundubu jjigae: silky soft tofu in a spicy, bubbling broth.",
+   "summary": "Join us at Nanoom for a fun and easy cooking class on making Korean soft tofu soup, also known as sundubu jjigae. Discover how to create a delicious and healthy meal that is perfect for any occasion. Our experienced chefs will guide you through the process, so you can make this flavorful dish at home.",
+   "bullets": [],
+   "alt": "Sundubu jjigae soft tofu stew bubbling in a black stone pot",
+   "images": [
+    {
+     "w": 400,
+     "h": 300,
+     "src": "assets/img/class-sundubu-400.webp"
+    },
+    {
+     "w": 500,
+     "h": 375,
+     "src": "assets/img/class-sundubu-500.webp"
+    }
+   ]
+  },
+  {
+   "slug": "tteokgalbi-korean-hamburger-steak",
+   "name": "TteokGalbi (Korean Hamburger Steak)",
+   "category": "bbq",
+   "categoryLabel": "BBQ & meat",
+   "price": 145,
+   "durationMin": 120,
+   "bookable": true,
+   "tagline": "Sweet, savory, and tender. Hand-knead and grill the royal way.",
+   "cook": "Hand-kneaded, grilled tteokgalbi beef patties.",
+   "summary": "Learn to make this classic Korean royal court dish: tender, juicy grilled beef patties seasoned with savory-sweet flavors and aromatic spices. In this hands-on class, you’ll master authentic techniques, cultural stories and plating tips to recreate this elegant favorite at home. Perfect for food lovers looking to elevate their Korean cooking beyond BBQ.",
+   "bullets": [],
+   "alt": "Tteokgalbi grilled beef patties garnished with greens on a brass plate",
+   "images": [
+    {
+     "w": 400,
+     "h": 300,
+     "src": "assets/img/class-tteokgalbi-400.webp"
+    },
+    {
+     "w": 800,
+     "h": 600,
+     "src": "assets/img/class-tteokgalbi-800.webp"
+    }
+   ]
+  },
+  {
+   "slug": "banchan-3-popular-side-dishes-1",
+   "name": "Banchan: 3 Popular Side Dishes",
+   "category": "banchan",
+   "categoryLabel": "Banchan & small plates",
+   "price": 125,
+   "durationMin": 120,
+   "bookable": false,
+   "tagline": "Three popular side dishes: fish cakes (or tofu), soybean sprouts and radish pickles.",
+   "cook": "Three popular side dishes: fish cakes (or tofu), soybean sprouts and radish pickles.",
+   "summary": "In a banchan-making class, participants learn to prepare a variety of traditional Korean side dishes, such as kimchi, seasoned vegetables and marinated tofu. The instructor guides students through key techniques like fermenting, pickling and seasoning to achieve the perfect balance of flavors. At the end of the class, everyone enjoys their handmade banchan, which can be paired with rice or other Korean dishes.",
+   "bullets": [],
+   "alt": "Assorted Korean banchan side dishes in small white bowls",
+   "images": [
+    {
+     "w": 400,
+     "h": 300,
+     "src": "assets/img/class-banchan-400.webp"
+    },
+    {
+     "w": 800,
+     "h": 600,
+     "src": "assets/img/class-banchan-800.webp"
+    }
+   ]
+  },
+  {
+   "slug": "dolsot-bibimbap-korean-rice-bowl",
+   "name": "Dolsot Bibimbap (Korean Rice Bowl)",
+   "category": "noodles",
+   "categoryLabel": "Noodles & rice",
+   "price": 125,
+   "durationMin": 120,
+   "bookable": false,
+   "tagline": "The sizzle you can hear. Master the art of the perfect crispy rice crust.",
+   "cook": "The sizzle you can hear. Master the art of the perfect crispy rice crust.",
+   "summary": "Learn how to make a delicious and nutritionally balanced Korean rice bowl with vegetables.",
+   "bullets": [
+    "Organic ingredients",
+    "Gluten free",
+    "Vegan/vegetarian option available"
+   ],
+   "alt": "Bibimbap in a dark stone bowl with a spoon and chopsticks",
+   "images": [
+    {
+     "w": 400,
+     "h": 300,
+     "src": "assets/img/class-bibimbap-400.webp"
+    },
+    {
+     "w": 800,
+     "h": 600,
+     "src": "assets/img/class-bibimbap-800.webp"
+    }
+   ]
+  },
+  {
+   "slug": "fresh-kimchi-making-korean-noodles-1",
+   "name": "Fresh Kimchi & Korean Noodles",
+   "category": "kimchi",
+   "categoryLabel": "Kimchi & fermentation",
+   "price": 125,
+   "durationMin": 120,
+   "bookable": false,
+   "tagline": "Learn to make authentic fresh kimchi and party noodles with us. Fresh ingredients and healthy recipes.",
+   "cook": "Learn to make authentic fresh kimchi and party noodles with us. Fresh ingredients and healthy recipes.",
+   "summary": "Want to learn to make fresh kimchi you can enjoy right away? We will help you master one of the most popular kinds of kimchi in Korean cuisine. All fresh natural ingredients and traditional methods, with a loving touch and intuitive preparation, are the secret to delicious kimchi. You can create it at Nanoom Korean Cooking Class!",
+   "bullets": [],
+   "alt": "Plate of fresh kimchi beside a bowl of Korean noodles in clear broth",
+   "images": [
+    {
+     "w": 225,
+     "h": 169,
+     "src": "assets/img/class-fresh-kimchi-225.webp"
+    }
+   ]
+  },
+  {
+   "slug": "jjajangmyeon-blackbean-noodles",
+   "name": "Jjajangmyeon (Black Bean Noodles)",
+   "category": "noodles",
+   "categoryLabel": "Noodles & rice",
+   "price": 125,
+   "durationMin": 120,
+   "bookable": false,
+   "tagline": "Dark, rich, and delicious. Learn the secret to authentic black bean sauce.",
+   "cook": "Dark, rich, and delicious. Learn the secret to authentic black bean sauce.",
+   "summary": "In a jjajangmyeon-making class, participants learn to prepare this beloved Korean-Chinese dish from scratch. The instructor guides students through stir-frying pork, onions and cabbage with chunjang (black bean paste) to create the dish’s signature savory-sweet flavor. After cooking, everyone enjoys their freshly made jjajangmyeon together.",
+   "bullets": [],
+   "alt": "Jjajangmyeon noodles in glossy black bean sauce topped with sliced cucumber",
+   "images": [
+    {
+     "w": 400,
+     "h": 300,
+     "src": "assets/img/class-jjajangmyeon-400.webp"
+    },
+    {
+     "w": 467,
+     "h": 350,
+     "src": "assets/img/class-jjajangmyeon-467.webp"
+    }
+   ]
+  },
+  {
+   "slug": "k-street-food-feast",
+   "name": "K-Street Food Feast",
+   "category": "banchan",
+   "categoryLabel": "Banchan & small plates",
+   "price": 125,
+   "durationMin": 120,
+   "bookable": false,
+   "tagline": "Bringing the market home. Spicy tteokbokki and savory eomuk skewers.",
+   "cook": "Bringing the market home. Spicy tteokbokki and savory eomuk skewers.",
+   "summary": "In this course, we’ll teach you how to make some of the most delicious and easy-to-prepare Korean street food dishes, including tteokbokki (spicy rice cakes), fish cake soup and mini kimbap (Korean rice rolls).",
+   "bullets": [],
+   "alt": "Korean street food: fish cake skewers, spicy tteokbokki and rows of kimbap",
+   "images": [
+    {
+     "w": 400,
+     "h": 300,
+     "src": "assets/img/class-street-400.webp"
+    },
+    {
+     "w": 525,
+     "h": 394,
+     "src": "assets/img/class-street-525.webp"
+    }
+   ]
+  },
+  {
+   "slug": "korean-bbq-short-ribs",
+   "name": "Korean BBQ Short Ribs",
+   "category": "bbq",
+   "categoryLabel": "BBQ & meat",
+   "price": 175,
+   "durationMin": 120,
+   "bookable": false,
+   "tagline": "King of the grill. Marinate and sear tender, premium Korean short ribs.",
+   "cook": "King of the grill. Marinate and sear tender, premium Korean short ribs.",
+   "summary": "Korean BBQ short ribs, aka kalbi or galbi, is one of the most famous Korean dishes. Explore the delicious celebration of this iconic dish at NaNoom, led by our expert chef instructors. We only use high-quality meat and natural ingredients, with everything made fresh from scratch.",
+   "bullets": [],
+   "alt": "Grilled Korean BBQ short ribs on a black plate",
+   "images": [
+    {
+     "w": 224,
+     "h": 168,
+     "src": "assets/img/class-shortribs-224.webp"
+    }
+   ]
+  },
+  {
+   "slug": "meat-jun-korean-hawaiian-pan-fried-beef",
+   "name": "Meat Jun (Korean-Hawaiian Pan-Fried Beef)",
+   "category": "bbq",
+   "categoryLabel": "BBQ & meat",
+   "price": 145,
+   "durationMin": 120,
+   "bookable": false,
+   "tagline": "Lightly battered, pan-fried perfection. A delicate Korean holiday classic.",
+   "cook": "Lightly battered, pan-fried perfection. A delicate Korean holiday classic.",
+   "summary": "Aloha! We are excited to offer a class on one of the most popular Korean-Hawaiian dishes: meat jun. We use premium beef, organic eggs and quality ingredients to make mouthwatering meat jun. With cucumber kimchi and potato salad, your aloha meat jun plate is ready to enjoy.",
+   "bullets": [],
+   "alt": "Meat jun, egg-battered pan-fried beef slices, on a brass plate",
+   "images": [
+    {
+     "w": 400,
+     "h": 300,
+     "src": "assets/img/class-meatjun-400.webp"
+    },
+    {
+     "w": 800,
+     "h": 600,
+     "src": "assets/img/class-meatjun-800.webp"
+    }
+   ]
+  },
+  {
+   "slug": "radish-kimchi-making",
+   "name": "Radish Kimchi Making",
+   "category": "kimchi",
+   "categoryLabel": "Kimchi & fermentation",
+   "price": 95,
+   "durationMin": 120,
+   "bookable": false,
+   "tagline": "Crunchy, tangy, and bold. Master the art of the perfect kkakdugi snap!",
+   "cook": "Crunchy, tangy, and bold. Master the art of the perfect kkakdugi snap!",
+   "summary": "Want to make fresh kimchi that is full of nutrients and a great source of probiotics on your own? Come join us to experience true Korean flavors and the stories behind them. Dr. Kay Park will lead you through an exploration of Korean cuisine in a unique and fascinating way.",
+   "bullets": [
+    "Vegetarian, vegan, fresh, organic ingredients",
+    "Learn healing properties and nutritional values",
+    "Hands-on cooking lesson and easy-to-follow recipe",
+    "Take home 32 oz of your own freshly made kimchi",
+    "Limited to 10 students"
+   ],
+   "alt": "Bowl of bright red cubed radish kimchi, kkakdugi",
+   "images": [
+    {
+     "w": 400,
+     "h": 300,
+     "src": "assets/img/class-radish-400.webp"
+    },
+    {
+     "w": 800,
+     "h": 600,
+     "src": "assets/img/class-radish-800.webp"
+    }
+   ]
+  },
+  {
+   "slug": "spicy-bbq-pork",
+   "name": "Spicy BBQ Pork (Jeyuk Bokkeum)",
+   "category": "bbq",
+   "categoryLabel": "BBQ & meat",
+   "price": 145,
+   "durationMin": 120,
+   "bookable": false,
+   "tagline": "Sweet heat in every bite. Master the spicy kick of jeyuk bokkeum.",
+   "cook": "Sweet heat in every bite. Master the spicy kick of jeyuk bokkeum.",
+   "summary": "Take your taste buds on a trip to Korea with our spicy BBQ pork class. Learn how to prepare this popular dish using sweet and savory seasonings that make it a mouth-watering experience. Along with our beef bulgogi class, this class is a must-try for foodies who are looking for new culinary experiences.",
+   "bullets": [],
+   "alt": "Spicy BBQ pork topped with shredded scallions on a cast-iron plate",
+   "images": [
+    {
+     "w": 225,
+     "h": 169,
+     "src": "assets/img/class-spicy-pork-225.webp"
+    }
+   ]
+  },
+  {
+   "slug": "spicy-korean-noodles-with-chives-pancake",
+   "name": "Spicy Korean Noodles with Chives Pancake",
+   "category": "noodles",
+   "categoryLabel": "Noodles & rice",
+   "price": 125,
+   "durationMin": 120,
+   "bookable": false,
+   "tagline": "The perfect pair: crispy chive pancakes and fiery spicy noodles.",
+   "cook": "The perfect pair: crispy chive pancakes and fiery spicy noodles.",
+   "summary": "A refreshing Korean summer dish of light wheat noodles and fresh organic vegetables with spicy sauce can be your creation! Expert food specialist JungA Chu will guide you with her detailed step-by-step instructions. A hands-on class full of nutrition and fun.",
+   "bullets": [],
+   "alt": "Bowl of spicy Korean noodles with a plate of chive pancakes on a wooden table",
+   "images": [
+    {
+     "w": 400,
+     "h": 300,
+     "src": "assets/img/class-spicy-noodles-400.webp"
+    },
+    {
+     "w": 800,
+     "h": 600,
+     "src": "assets/img/class-spicy-noodles-800.webp"
+    }
+   ]
+  },
+  {
+   "slug": "taste-talk-korean",
+   "name": "Taste & Talk Korean",
+   "category": "language",
+   "categoryLabel": "Language",
+   "price": 69.95,
+   "durationMin": 120,
+   "bookable": false,
+   "tagline": "Language through food, stories and culture.",
+   "cook": "Language through food, stories and culture.",
+   "summary": "Taste & Talk Korean is not a traditional language class; it’s a cultural experience. At NaNoom, students learn Korean the way it’s naturally shared in Korea: around the table, through stories, food, music and everyday conversation.",
+   "bullets": [
+    "Language and culture taught together, not separately",
+    "Learn through food, tea, stories, music and media",
+    "Practical Korean for real-life situations",
+    "Beginner-friendly and drop-in friendly",
+    "Small group, community-focused learning",
+    "Led by a native Korean instructor in a relaxed environment"
+   ],
+   "alt": "Four people studying Korean together around a table of food, with the words Taste & Talk Korean",
+   "images": [
+    {
+     "w": 400,
+     "h": 300,
+     "src": "assets/img/class-taste-talk-400.webp"
+    },
+    {
+     "w": 800,
+     "h": 600,
+     "src": "assets/img/class-taste-talk-800.webp"
+    }
+   ]
+  }
+ ],
+ "sessions": [
+  {
+   "id": "s1001",
+   "classSlug": "healing-korean-food-and-tea",
+   "date": "2026-12-05",
+   "time": "11:00",
+   "capacity": 10,
+   "status": "open"
+  },
+  {
+   "id": "s1002",
+   "classSlug": "japchae-korean-glass-noodles",
+   "date": "2026-12-05",
+   "time": "15:30",
+   "capacity": 10,
+   "status": "open"
+  },
+  {
+   "id": "s1003",
+   "classSlug": "gamjatang-pork-ribs-and-potato-soup",
+   "date": "2026-12-05",
+   "time": "18:30",
+   "capacity": 10,
+   "status": "open"
+  },
+  {
+   "id": "s1004",
+   "classSlug": "ginseng-chicken-soup-cucumber-kimchi",
+   "date": "2026-12-06",
+   "time": "11:00",
+   "capacity": 10,
+   "status": "open"
+  },
+  {
+   "id": "s1005",
+   "classSlug": "sundubu-jjigae-making-soft-tofu-soup",
+   "date": "2026-12-06",
+   "time": "15:30",
+   "capacity": 10,
+   "status": "open"
+  },
+  {
+   "id": "s1006",
+   "classSlug": "seafood-pancake-making",
+   "date": "2026-12-09",
+   "time": "18:00",
+   "capacity": 8,
+   "status": "open"
+  },
+  {
+   "id": "s1007",
+   "classSlug": "rice-cakes-soup",
+   "date": "2026-12-10",
+   "time": "18:00",
+   "capacity": 8,
+   "status": "open"
+  },
+  {
+   "id": "s1008",
+   "classSlug": "homemade-rice-wine-kimchi-pancake",
+   "date": "2026-12-11",
+   "time": "18:00",
+   "capacity": 8,
+   "status": "open"
+  },
+  {
+   "id": "s1009",
+   "classSlug": "homemade-gochujang-korean-chili-paste",
+   "date": "2026-12-12",
+   "time": "11:00",
+   "capacity": 10,
+   "status": "open"
+  },
+  {
+   "id": "s1010",
+   "classSlug": "bossam-7-spiced-pork-fresh-kimchi-1",
+   "date": "2026-12-12",
+   "time": "15:30",
+   "capacity": 10,
+   "status": "open"
+  },
+  {
+   "id": "s1011",
+   "classSlug": "budae-jjigae-aka-army-soup",
+   "date": "2026-12-12",
+   "time": "18:30",
+   "capacity": 10,
+   "status": "open"
+  },
+  {
+   "id": "s1012",
+   "classSlug": "mandu-korean-potstickers",
+   "date": "2026-12-13",
+   "time": "11:00",
+   "capacity": 10,
+   "status": "open"
+  },
+  {
+   "id": "s1013",
+   "classSlug": "tteokgalbi-korean-hamburger-steak",
+   "date": "2026-12-13",
+   "time": "15:30",
+   "capacity": 10,
+   "status": "open"
+  },
+  {
+   "id": "s1014",
+   "classSlug": "dakgalbi-korean-bbq-chicken",
+   "date": "2026-12-16",
+   "time": "18:00",
+   "capacity": 8,
+   "status": "open"
+  },
+  {
+   "id": "s1015",
+   "classSlug": "kimbap-spicy-rice-cake-skewer",
+   "date": "2026-12-17",
+   "time": "18:00",
+   "capacity": 8,
+   "status": "open"
+  },
+  {
+   "id": "s1016",
+   "classSlug": "authentic-kimchi-making",
+   "date": "2026-12-18",
+   "time": "18:00",
+   "capacity": 8,
+   "status": "open"
+  },
+  {
+   "id": "s1017",
+   "classSlug": "bulgogi-korean-bbq-beef-1",
+   "date": "2026-12-19",
+   "time": "11:00",
+   "capacity": 10,
+   "status": "open"
+  },
+  {
+   "id": "s1018",
+   "classSlug": "healing-korean-food-and-tea",
+   "date": "2026-12-19",
+   "time": "15:30",
+   "capacity": 10,
+   "status": "open"
+  },
+  {
+   "id": "s1019",
+   "classSlug": "japchae-korean-glass-noodles",
+   "date": "2026-12-19",
+   "time": "18:30",
+   "capacity": 10,
+   "status": "open"
+  },
+  {
+   "id": "s1020",
+   "classSlug": "gamjatang-pork-ribs-and-potato-soup",
+   "date": "2026-12-20",
+   "time": "11:00",
+   "capacity": 10,
+   "status": "open"
+  },
+  {
+   "id": "s1021",
+   "classSlug": "ginseng-chicken-soup-cucumber-kimchi",
+   "date": "2026-12-20",
+   "time": "15:30",
+   "capacity": 10,
+   "status": "open"
+  },
+  {
+   "id": "s1022",
+   "classSlug": "sundubu-jjigae-making-soft-tofu-soup",
+   "date": "2026-12-23",
+   "time": "18:00",
+   "capacity": 8,
+   "status": "open"
+  },
+  {
+   "id": "s1023",
+   "classSlug": "seafood-pancake-making",
+   "date": "2026-12-24",
+   "time": "18:00",
+   "capacity": 8,
+   "status": "open"
+  },
+  {
+   "id": "s1024",
+   "classSlug": "rice-cakes-soup",
+   "date": "2026-12-25",
+   "time": "18:00",
+   "capacity": 8,
+   "status": "open"
+  },
+  {
+   "id": "s1025",
+   "classSlug": "homemade-rice-wine-kimchi-pancake",
+   "date": "2026-12-26",
+   "time": "11:00",
+   "capacity": 10,
+   "status": "open"
+  },
+  {
+   "id": "s1026",
+   "classSlug": "homemade-gochujang-korean-chili-paste",
+   "date": "2026-12-26",
+   "time": "15:30",
+   "capacity": 10,
+   "status": "open"
+  },
+  {
+   "id": "s1027",
+   "classSlug": "bossam-7-spiced-pork-fresh-kimchi-1",
+   "date": "2026-12-26",
+   "time": "18:30",
+   "capacity": 10,
+   "status": "open"
+  },
+  {
+   "id": "s1028",
+   "classSlug": "budae-jjigae-aka-army-soup",
+   "date": "2026-12-27",
+   "time": "11:00",
+   "capacity": 10,
+   "status": "open"
+  },
+  {
+   "id": "s1029",
+   "classSlug": "mandu-korean-potstickers",
+   "date": "2026-12-27",
+   "time": "15:30",
+   "capacity": 10,
+   "status": "open"
+  },
+  {
+   "id": "s1030",
+   "classSlug": "tteokgalbi-korean-hamburger-steak",
+   "date": "2026-12-30",
+   "time": "18:00",
+   "capacity": 8,
+   "status": "open"
+  },
+  {
+   "id": "s1031",
+   "classSlug": "dakgalbi-korean-bbq-chicken",
+   "date": "2026-12-31",
+   "time": "18:00",
+   "capacity": 8,
+   "status": "open"
+  },
+  {
+   "id": "s1032",
+   "classSlug": "kimbap-spicy-rice-cake-skewer",
+   "date": "2027-01-01",
+   "time": "18:00",
+   "capacity": 8,
+   "status": "open"
+  },
+  {
+   "id": "s1033",
+   "classSlug": "authentic-kimchi-making",
+   "date": "2027-01-02",
+   "time": "11:00",
+   "capacity": 10,
+   "status": "open"
+  },
+  {
+   "id": "s1034",
+   "classSlug": "bulgogi-korean-bbq-beef-1",
+   "date": "2027-01-02",
+   "time": "15:30",
+   "capacity": 10,
+   "status": "open"
+  },
+  {
+   "id": "s1035",
+   "classSlug": "healing-korean-food-and-tea",
+   "date": "2027-01-02",
+   "time": "18:30",
+   "capacity": 10,
+   "status": "open"
+  },
+  {
+   "id": "s1036",
+   "classSlug": "japchae-korean-glass-noodles",
+   "date": "2027-01-03",
+   "time": "11:00",
+   "capacity": 10,
+   "status": "open"
+  },
+  {
+   "id": "s1037",
+   "classSlug": "gamjatang-pork-ribs-and-potato-soup",
+   "date": "2027-01-03",
+   "time": "15:30",
+   "capacity": 10,
+   "status": "open"
+  },
+  {
+   "id": "s1038",
+   "classSlug": "ginseng-chicken-soup-cucumber-kimchi",
+   "date": "2027-01-06",
+   "time": "18:00",
+   "capacity": 8,
+   "status": "open"
+  },
+  {
+   "id": "s1039",
+   "classSlug": "sundubu-jjigae-making-soft-tofu-soup",
+   "date": "2027-01-07",
+   "time": "18:00",
+   "capacity": 8,
+   "status": "open"
+  },
+  {
+   "id": "s1040",
+   "classSlug": "seafood-pancake-making",
+   "date": "2027-01-08",
+   "time": "18:00",
+   "capacity": 8,
+   "status": "open"
+  },
+  {
+   "id": "s1041",
+   "classSlug": "rice-cakes-soup",
+   "date": "2027-01-09",
+   "time": "11:00",
+   "capacity": 10,
+   "status": "open"
+  },
+  {
+   "id": "s1042",
+   "classSlug": "homemade-rice-wine-kimchi-pancake",
+   "date": "2027-01-09",
+   "time": "15:30",
+   "capacity": 10,
+   "status": "open"
+  },
+  {
+   "id": "s1043",
+   "classSlug": "homemade-gochujang-korean-chili-paste",
+   "date": "2027-01-09",
+   "time": "18:30",
+   "capacity": 10,
+   "status": "open"
+  },
+  {
+   "id": "s1044",
+   "classSlug": "bossam-7-spiced-pork-fresh-kimchi-1",
+   "date": "2027-01-10",
+   "time": "11:00",
+   "capacity": 10,
+   "status": "open"
+  },
+  {
+   "id": "s1045",
+   "classSlug": "budae-jjigae-aka-army-soup",
+   "date": "2027-01-10",
+   "time": "15:30",
+   "capacity": 10,
+   "status": "open"
+  },
+  {
+   "id": "s1046",
+   "classSlug": "mandu-korean-potstickers",
+   "date": "2027-01-13",
+   "time": "18:00",
+   "capacity": 8,
+   "status": "open"
+  },
+  {
+   "id": "s1047",
+   "classSlug": "tteokgalbi-korean-hamburger-steak",
+   "date": "2027-01-14",
+   "time": "18:00",
+   "capacity": 8,
+   "status": "open"
+  },
+  {
+   "id": "s1048",
+   "classSlug": "dakgalbi-korean-bbq-chicken",
+   "date": "2027-01-15",
+   "time": "18:00",
+   "capacity": 8,
+   "status": "open"
+  },
+  {
+   "id": "s1049",
+   "classSlug": "kimbap-spicy-rice-cake-skewer",
+   "date": "2027-01-16",
+   "time": "11:00",
+   "capacity": 10,
+   "status": "open"
+  },
+  {
+   "id": "s1050",
+   "classSlug": "authentic-kimchi-making",
+   "date": "2027-01-16",
+   "time": "15:30",
+   "capacity": 10,
+   "status": "open"
+  },
+  {
+   "id": "s1051",
+   "classSlug": "bulgogi-korean-bbq-beef-1",
+   "date": "2027-01-16",
+   "time": "18:30",
+   "capacity": 10,
+   "status": "open"
+  },
+  {
+   "id": "s1052",
+   "classSlug": "healing-korean-food-and-tea",
+   "date": "2027-01-17",
+   "time": "11:00",
+   "capacity": 10,
+   "status": "open"
+  },
+  {
+   "id": "s1053",
+   "classSlug": "japchae-korean-glass-noodles",
+   "date": "2027-01-17",
+   "time": "15:30",
+   "capacity": 10,
+   "status": "open"
+  },
+  {
+   "id": "s1054",
+   "classSlug": "gamjatang-pork-ribs-and-potato-soup",
+   "date": "2027-01-20",
+   "time": "18:00",
+   "capacity": 8,
+   "status": "open"
+  },
+  {
+   "id": "s1055",
+   "classSlug": "ginseng-chicken-soup-cucumber-kimchi",
+   "date": "2027-01-21",
+   "time": "18:00",
+   "capacity": 8,
+   "status": "open"
+  },
+  {
+   "id": "s1056",
+   "classSlug": "sundubu-jjigae-making-soft-tofu-soup",
+   "date": "2027-01-22",
+   "time": "18:00",
+   "capacity": 8,
+   "status": "open"
+  },
+  {
+   "id": "s1057",
+   "classSlug": "seafood-pancake-making",
+   "date": "2027-01-23",
+   "time": "11:00",
+   "capacity": 10,
+   "status": "open"
+  },
+  {
+   "id": "s1058",
+   "classSlug": "rice-cakes-soup",
+   "date": "2027-01-23",
+   "time": "15:30",
+   "capacity": 10,
+   "status": "open"
+  },
+  {
+   "id": "s1059",
+   "classSlug": "homemade-rice-wine-kimchi-pancake",
+   "date": "2027-01-23",
+   "time": "18:30",
+   "capacity": 10,
+   "status": "open"
+  },
+  {
+   "id": "s1060",
+   "classSlug": "homemade-gochujang-korean-chili-paste",
+   "date": "2027-01-24",
+   "time": "11:00",
+   "capacity": 10,
+   "status": "open"
+  },
+  {
+   "id": "s1061",
+   "classSlug": "bossam-7-spiced-pork-fresh-kimchi-1",
+   "date": "2027-01-24",
+   "time": "15:30",
+   "capacity": 10,
+   "status": "open"
+  },
+  {
+   "id": "s1062",
+   "classSlug": "budae-jjigae-aka-army-soup",
+   "date": "2027-01-27",
+   "time": "18:00",
+   "capacity": 8,
+   "status": "open"
+  },
+  {
+   "id": "s1063",
+   "classSlug": "mandu-korean-potstickers",
+   "date": "2027-01-28",
+   "time": "18:00",
+   "capacity": 8,
+   "status": "open"
+  },
+  {
+   "id": "s1064",
+   "classSlug": "tteokgalbi-korean-hamburger-steak",
+   "date": "2027-01-29",
+   "time": "18:00",
+   "capacity": 8,
+   "status": "open"
+  }
+ ],
+ "bookings": [
+  {
+   "ref": "NN-DEMO01",
+   "sessionId": "s1001",
+   "guests": 1,
+   "name": "Jamie Rivera",
+   "email": "jamie.rivera@example.com",
+   "phone": "(206) 555-0110",
+   "notes": "Demo booking. One guest is vegetarian.",
+   "waiver": true,
+   "status": "confirmed",
+   "payment": {
+    "method": "pay_at_class",
+    "status": "unpaid",
+    "amount": 125
+   },
+   "total": 125,
+   "createdAt": "2026-12-04T22:18:02Z",
+   "cancelledAt": null
+  },
+  {
+   "ref": "NN-DEMO02",
+   "sessionId": "s1001",
+   "guests": 4,
+   "name": "Priya Shah",
+   "email": "priya.shah@example.com",
+   "phone": "(206) 555-0111",
+   "notes": "Demo booking",
+   "waiver": true,
+   "status": "confirmed",
+   "payment": {
+    "method": "pay_at_class",
+    "status": "unpaid",
+    "amount": 500
+   },
+   "total": 500,
+   "createdAt": "2026-12-04T22:18:02Z",
+   "cancelledAt": null
+  },
+  {
+   "ref": "NN-DEMO03",
+   "sessionId": "s1002",
+   "guests": 7,
+   "name": "Marcus Lee",
+   "email": "marcus.lee@example.com",
+   "phone": "(206) 555-0112",
+   "notes": "Demo booking",
+   "waiver": true,
+   "status": "confirmed",
+   "payment": {
+    "method": "pay_at_class",
+    "status": "unpaid",
+    "amount": 875
+   },
+   "total": 875,
+   "createdAt": "2026-12-04T22:18:02Z",
+   "cancelledAt": null
+  },
+  {
+   "ref": "NN-DEMO04",
+   "sessionId": "s1002",
+   "guests": 3,
+   "name": "Hannah Brooks",
+   "email": "hannah.brooks@example.com",
+   "phone": "(206) 555-0113",
+   "notes": "Demo booking. One guest is vegetarian.",
+   "waiver": true,
+   "status": "confirmed",
+   "payment": {
+    "method": "pay_at_class",
+    "status": "unpaid",
+    "amount": 375
+   },
+   "total": 375,
+   "createdAt": "2026-12-04T22:18:02Z",
+   "cancelledAt": null
+  },
+  {
+   "ref": "NN-DEMO05",
+   "sessionId": "s1003",
+   "guests": 4,
+   "name": "Daniel Park",
+   "email": "daniel.park@example.com",
+   "phone": "(206) 555-0114",
+   "notes": "Demo booking",
+   "waiver": true,
+   "status": "confirmed",
+   "payment": {
+    "method": "pay_at_class",
+    "status": "unpaid",
+    "amount": 580
+   },
+   "total": 580,
+   "createdAt": "2026-12-04T22:18:02Z",
+   "cancelledAt": null
+  },
+  {
+   "ref": "NN-DEMO06",
+   "sessionId": "s1003",
+   "guests": 3,
+   "name": "Sofia Alvarez",
+   "email": "sofia.alvarez@example.com",
+   "phone": "(206) 555-0115",
+   "notes": "Demo booking",
+   "waiver": true,
+   "status": "confirmed",
+   "payment": {
+    "method": "pay_at_class",
+    "status": "unpaid",
+    "amount": 435
+   },
+   "total": 435,
+   "createdAt": "2026-12-04T22:18:02Z",
+   "cancelledAt": null
+  },
+  {
+   "ref": "NN-DEMO07",
+   "sessionId": "s1004",
+   "guests": 8,
+   "name": "Ethan Cole",
+   "email": "ethan.cole@example.com",
+   "phone": "(206) 555-0116",
+   "notes": "Demo booking. One guest is vegetarian.",
+   "waiver": true,
+   "status": "confirmed",
+   "payment": {
+    "method": "pay_at_class",
+    "status": "unpaid",
+    "amount": 1320
+   },
+   "total": 1320,
+   "createdAt": "2026-12-04T22:18:02Z",
+   "cancelledAt": null
+  },
+  {
+   "ref": "NN-DEMO08",
+   "sessionId": "s1005",
+   "guests": 2,
+   "name": "Mina Choi",
+   "email": "mina.choi@example.com",
+   "phone": "(206) 555-0117",
+   "notes": "Demo booking",
+   "waiver": true,
+   "status": "confirmed",
+   "payment": {
+    "method": "pay_at_class",
+    "status": "unpaid",
+    "amount": 250
+   },
+   "total": 250,
+   "createdAt": "2026-12-04T22:18:02Z",
+   "cancelledAt": null
+  },
+  {
+   "ref": "NN-DEMO09",
+   "sessionId": "s1005",
+   "guests": 1,
+   "name": "Olivia Grant",
+   "email": "olivia.grant@example.com",
+   "phone": "(206) 555-0118",
+   "notes": "Demo booking",
+   "waiver": true,
+   "status": "confirmed",
+   "payment": {
+    "method": "pay_at_class",
+    "status": "unpaid",
+    "amount": 125
+   },
+   "total": 125,
+   "createdAt": "2026-12-04T22:18:02Z",
+   "cancelledAt": null
+  },
+  {
+   "ref": "NN-DEMO10",
+   "sessionId": "s1007",
+   "guests": 2,
+   "name": "Noah Kim",
+   "email": "noah.kim@example.com",
+   "phone": "(206) 555-0119",
+   "notes": "Demo booking. One guest is vegetarian.",
+   "waiver": true,
+   "status": "confirmed",
+   "payment": {
+    "method": "pay_at_class",
+    "status": "unpaid",
+    "amount": 250
+   },
+   "total": 250,
+   "createdAt": "2026-12-04T22:18:02Z",
+   "cancelledAt": null
+  },
+  {
+   "ref": "NN-DEMO11",
+   "sessionId": "s1008",
+   "guests": 2,
+   "name": "Lena Fischer",
+   "email": "lena.fischer@example.com",
+   "phone": "(206) 555-0120",
+   "notes": "Demo booking",
+   "waiver": true,
+   "status": "confirmed",
+   "payment": {
+    "method": "pay_at_class",
+    "status": "unpaid",
+    "amount": 290
+   },
+   "total": 290,
+   "createdAt": "2026-12-04T22:18:02Z",
+   "cancelledAt": null
+  },
+  {
+   "ref": "NN-DEMO12",
+   "sessionId": "s1009",
+   "guests": 1,
+   "name": "Tom Nguyen",
+   "email": "tom.nguyen@example.com",
+   "phone": "(206) 555-0121",
+   "notes": "Demo booking",
+   "waiver": true,
+   "status": "confirmed",
+   "payment": {
+    "method": "pay_at_class",
+    "status": "unpaid",
+    "amount": 145
+   },
+   "total": 145,
+   "createdAt": "2026-12-04T22:18:02Z",
+   "cancelledAt": null
+  },
+  {
+   "ref": "NN-DEMO13",
+   "sessionId": "s1010",
+   "guests": 4,
+   "name": "Grace Miller",
+   "email": "grace.miller@example.com",
+   "phone": "(206) 555-0122",
+   "notes": "Demo booking. One guest is vegetarian.",
+   "waiver": true,
+   "status": "confirmed",
+   "payment": {
+    "method": "pay_at_class",
+    "status": "unpaid",
+    "amount": 580
+   },
+   "total": 580,
+   "createdAt": "2026-12-04T22:18:02Z",
+   "cancelledAt": null
+  },
+  {
+   "ref": "NN-DEMO14",
+   "sessionId": "s1011",
+   "guests": 3,
+   "name": "Aiden Wong",
+   "email": "aiden.wong@example.com",
+   "phone": "(206) 555-0123",
+   "notes": "Demo booking",
+   "waiver": true,
+   "status": "confirmed",
+   "payment": {
+    "method": "pay_at_class",
+    "status": "unpaid",
+    "amount": 375
+   },
+   "total": 375,
+   "createdAt": "2026-12-04T22:18:02Z",
+   "cancelledAt": null
+  },
+  {
+   "ref": "NN-DEMO15",
+   "sessionId": "s1014",
+   "guests": 2,
+   "name": "Jamie Rivera",
+   "email": "jamie.rivera@example.com",
+   "phone": "(206) 555-0124",
+   "notes": "Demo booking",
+   "waiver": true,
+   "status": "confirmed",
+   "payment": {
+    "method": "pay_at_class",
+    "status": "unpaid",
+    "amount": 290
+   },
+   "total": 290,
+   "createdAt": "2026-12-04T22:18:02Z",
+   "cancelledAt": null
+  },
+  {
+   "ref": "NN-DEMO16",
+   "sessionId": "s1014",
+   "guests": 4,
+   "name": "Priya Shah",
+   "email": "priya.shah@example.com",
+   "phone": "(206) 555-0125",
+   "notes": "Demo booking. One guest is vegetarian.",
+   "waiver": true,
+   "status": "confirmed",
+   "payment": {
+    "method": "pay_at_class",
+    "status": "unpaid",
+    "amount": 580
+   },
+   "total": 580,
+   "createdAt": "2026-12-04T22:18:02Z",
+   "cancelledAt": null
+  },
+  {
+   "ref": "NN-DEMO17",
+   "sessionId": "s1016",
+   "guests": 1,
+   "name": "Marcus Lee",
+   "email": "marcus.lee@example.com",
+   "phone": "(206) 555-0126",
+   "notes": "Demo booking",
+   "waiver": true,
+   "status": "confirmed",
+   "payment": {
+    "method": "pay_at_class",
+    "status": "unpaid",
+    "amount": 125
+   },
+   "total": 125,
+   "createdAt": "2026-12-04T22:18:02Z",
+   "cancelledAt": null
+  },
+  {
+   "ref": "NN-DEMO18",
+   "sessionId": "s1017",
+   "guests": 2,
+   "name": "Hannah Brooks",
+   "email": "hannah.brooks@example.com",
+   "phone": "(206) 555-0127",
+   "notes": "Demo booking",
+   "waiver": true,
+   "status": "confirmed",
+   "payment": {
+    "method": "pay_at_class",
+    "status": "unpaid",
+    "amount": 290
+   },
+   "total": 290,
+   "createdAt": "2026-12-04T22:18:02Z",
+   "cancelledAt": null
+  },
+  {
+   "ref": "NN-DEMO19",
+   "sessionId": "s1021",
+   "guests": 2,
+   "name": "Daniel Park",
+   "email": "daniel.park@example.com",
+   "phone": "(206) 555-0128",
+   "notes": "Demo booking. One guest is vegetarian.",
+   "waiver": true,
+   "status": "confirmed",
+   "payment": {
+    "method": "pay_at_class",
+    "status": "unpaid",
+    "amount": 330
+   },
+   "total": 330,
+   "createdAt": "2026-12-04T22:18:02Z",
+   "cancelledAt": null
+  },
+  {
+   "ref": "NN-DEMO20",
+   "sessionId": "s1022",
+   "guests": 2,
+   "name": "Sofia Alvarez",
+   "email": "sofia.alvarez@example.com",
+   "phone": "(206) 555-0129",
+   "notes": "Demo booking",
+   "waiver": true,
+   "status": "confirmed",
+   "payment": {
+    "method": "pay_at_class",
+    "status": "unpaid",
+    "amount": 250
+   },
+   "total": 250,
+   "createdAt": "2026-12-04T22:18:02Z",
+   "cancelledAt": null
+  },
+  {
+   "ref": "NN-DEMO21",
+   "sessionId": "s1026",
+   "guests": 2,
+   "name": "Ethan Cole",
+   "email": "ethan.cole@example.com",
+   "phone": "(206) 555-0130",
+   "notes": "Demo booking",
+   "waiver": true,
+   "status": "confirmed",
+   "payment": {
+    "method": "pay_at_class",
+    "status": "unpaid",
+    "amount": 290
+   },
+   "total": 290,
+   "createdAt": "2026-12-04T22:18:02Z",
+   "cancelledAt": null
+  },
+  {
+   "ref": "NN-DEMO22",
+   "sessionId": "s1026",
+   "guests": 4,
+   "name": "Mina Choi",
+   "email": "mina.choi@example.com",
+   "phone": "(206) 555-0131",
+   "notes": "Demo booking. One guest is vegetarian.",
+   "waiver": true,
+   "status": "confirmed",
+   "payment": {
+    "method": "pay_at_class",
+    "status": "unpaid",
+    "amount": 580
+   },
+   "total": 580,
+   "createdAt": "2026-12-04T22:18:02Z",
+   "cancelledAt": null
+  },
+  {
+   "ref": "NN-DEMO23",
+   "sessionId": "s1028",
+   "guests": 2,
+   "name": "Olivia Grant",
+   "email": "olivia.grant@example.com",
+   "phone": "(206) 555-0132",
+   "notes": "Demo booking",
+   "waiver": true,
+   "status": "confirmed",
+   "payment": {
+    "method": "pay_at_class",
+    "status": "unpaid",
+    "amount": 250
+   },
+   "total": 250,
+   "createdAt": "2026-12-04T22:18:02Z",
+   "cancelledAt": null
+  },
+  {
+   "ref": "NN-DEMO24",
+   "sessionId": "s1035",
+   "guests": 2,
+   "name": "Noah Kim",
+   "email": "noah.kim@example.com",
+   "phone": "(206) 555-0133",
+   "notes": "Demo booking",
+   "waiver": true,
+   "status": "confirmed",
+   "payment": {
+    "method": "pay_at_class",
+    "status": "unpaid",
+    "amount": 250
+   },
+   "total": 250,
+   "createdAt": "2026-12-04T22:18:02Z",
+   "cancelledAt": null
+  },
+  {
+   "ref": "NN-DEMO25",
+   "sessionId": "s1037",
+   "guests": 2,
+   "name": "Lena Fischer",
+   "email": "lena.fischer@example.com",
+   "phone": "(206) 555-0134",
+   "notes": "Demo booking. One guest is vegetarian.",
+   "waiver": true,
+   "status": "confirmed",
+   "payment": {
+    "method": "pay_at_class",
+    "status": "unpaid",
+    "amount": 290
+   },
+   "total": 290,
+   "createdAt": "2026-12-04T22:18:02Z",
+   "cancelledAt": null
+  },
+  {
+   "ref": "NN-DEMO26",
+   "sessionId": "s1037",
+   "guests": 2,
+   "name": "Tom Nguyen",
+   "email": "tom.nguyen@example.com",
+   "phone": "(206) 555-0135",
+   "notes": "Demo booking",
+   "waiver": true,
+   "status": "confirmed",
+   "payment": {
+    "method": "pay_at_class",
+    "status": "unpaid",
+    "amount": 290
+   },
+   "total": 290,
+   "createdAt": "2026-12-04T22:18:02Z",
+   "cancelledAt": null
+  },
+  {
+   "ref": "NN-DEMO27",
+   "sessionId": "s1039",
+   "guests": 3,
+   "name": "Grace Miller",
+   "email": "grace.miller@example.com",
+   "phone": "(206) 555-0136",
+   "notes": "Demo booking",
+   "waiver": true,
+   "status": "confirmed",
+   "payment": {
+    "method": "pay_at_class",
+    "status": "unpaid",
+    "amount": 375
+   },
+   "total": 375,
+   "createdAt": "2026-12-04T22:18:02Z",
+   "cancelledAt": null
+  },
+  {
+   "ref": "NN-DEMO28",
+   "sessionId": "s1039",
+   "guests": 2,
+   "name": "Aiden Wong",
+   "email": "aiden.wong@example.com",
+   "phone": "(206) 555-0137",
+   "notes": "Demo booking. One guest is vegetarian.",
+   "waiver": true,
+   "status": "confirmed",
+   "payment": {
+    "method": "pay_at_class",
+    "status": "unpaid",
+    "amount": 250
+   },
+   "total": 250,
+   "createdAt": "2026-12-04T22:18:02Z",
+   "cancelledAt": null
+  },
+  {
+   "ref": "NN-DEMO29",
+   "sessionId": "s1040",
+   "guests": 4,
+   "name": "Jamie Rivera",
+   "email": "jamie.rivera@example.com",
+   "phone": "(206) 555-0138",
+   "notes": "Demo booking",
+   "waiver": true,
+   "status": "confirmed",
+   "payment": {
+    "method": "pay_at_class",
+    "status": "unpaid",
+    "amount": 500
+   },
+   "total": 500,
+   "createdAt": "2026-12-04T22:18:02Z",
+   "cancelledAt": null
+  },
+  {
+   "ref": "NN-DEMO30",
+   "sessionId": "s1045",
+   "guests": 4,
+   "name": "Priya Shah",
+   "email": "priya.shah@example.com",
+   "phone": "(206) 555-0139",
+   "notes": "Demo booking",
+   "waiver": true,
+   "status": "confirmed",
+   "payment": {
+    "method": "pay_at_class",
+    "status": "unpaid",
+    "amount": 500
+   },
+   "total": 500,
+   "createdAt": "2026-12-04T22:18:02Z",
+   "cancelledAt": null
+  },
+  {
+   "ref": "NN-DEMO31",
+   "sessionId": "s1049",
+   "guests": 3,
+   "name": "Marcus Lee",
+   "email": "marcus.lee@example.com",
+   "phone": "(206) 555-0140",
+   "notes": "Demo booking. One guest is vegetarian.",
+   "waiver": true,
+   "status": "confirmed",
+   "payment": {
+    "method": "pay_at_class",
+    "status": "unpaid",
+    "amount": 375
+   },
+   "total": 375,
+   "createdAt": "2026-12-04T22:18:02Z",
+   "cancelledAt": null
+  },
+  {
+   "ref": "NN-DEMO32",
+   "sessionId": "s1051",
+   "guests": 3,
+   "name": "Hannah Brooks",
+   "email": "hannah.brooks@example.com",
+   "phone": "(206) 555-0141",
+   "notes": "Demo booking",
+   "waiver": true,
+   "status": "confirmed",
+   "payment": {
+    "method": "pay_at_class",
+    "status": "unpaid",
+    "amount": 435
+   },
+   "total": 435,
+   "createdAt": "2026-12-04T22:18:02Z",
+   "cancelledAt": null
+  },
+  {
+   "ref": "NN-DEMO33",
+   "sessionId": "s1051",
+   "guests": 4,
+   "name": "Daniel Park",
+   "email": "daniel.park@example.com",
+   "phone": "(206) 555-0142",
+   "notes": "Demo booking",
+   "waiver": true,
+   "status": "confirmed",
+   "payment": {
+    "method": "pay_at_class",
+    "status": "unpaid",
+    "amount": 580
+   },
+   "total": 580,
+   "createdAt": "2026-12-04T22:18:02Z",
+   "cancelledAt": null
+  },
+  {
+   "ref": "NN-DEMO34",
+   "sessionId": "s1052",
+   "guests": 1,
+   "name": "Sofia Alvarez",
+   "email": "sofia.alvarez@example.com",
+   "phone": "(206) 555-0143",
+   "notes": "Demo booking. One guest is vegetarian.",
+   "waiver": true,
+   "status": "confirmed",
+   "payment": {
+    "method": "pay_at_class",
+    "status": "unpaid",
+    "amount": 125
+   },
+   "total": 125,
+   "createdAt": "2026-12-04T22:18:02Z",
+   "cancelledAt": null
+  },
+  {
+   "ref": "NN-DEMO35",
+   "sessionId": "s1052",
+   "guests": 1,
+   "name": "Ethan Cole",
+   "email": "ethan.cole@example.com",
+   "phone": "(206) 555-0144",
+   "notes": "Demo booking",
+   "waiver": true,
+   "status": "confirmed",
+   "payment": {
+    "method": "pay_at_class",
+    "status": "unpaid",
+    "amount": 125
+   },
+   "total": 125,
+   "createdAt": "2026-12-04T22:18:02Z",
+   "cancelledAt": null
+  },
+  {
+   "ref": "NN-DEMO36",
+   "sessionId": "s1055",
+   "guests": 2,
+   "name": "Mina Choi",
+   "email": "mina.choi@example.com",
+   "phone": "(206) 555-0145",
+   "notes": "Demo booking",
+   "waiver": true,
+   "status": "confirmed",
+   "payment": {
+    "method": "pay_at_class",
+    "status": "unpaid",
+    "amount": 330
+   },
+   "total": 330,
+   "createdAt": "2026-12-04T22:18:02Z",
+   "cancelledAt": null
+  },
+  {
+   "ref": "NN-DEMO37",
+   "sessionId": "s1055",
+   "guests": 1,
+   "name": "Olivia Grant",
+   "email": "olivia.grant@example.com",
+   "phone": "(206) 555-0146",
+   "notes": "Demo booking. One guest is vegetarian.",
+   "waiver": true,
+   "status": "confirmed",
+   "payment": {
+    "method": "pay_at_class",
+    "status": "unpaid",
+    "amount": 165
+   },
+   "total": 165,
+   "createdAt": "2026-12-04T22:18:02Z",
+   "cancelledAt": null
+  },
+  {
+   "ref": "NN-DEMO38",
+   "sessionId": "s1056",
+   "guests": 3,
+   "name": "Noah Kim",
+   "email": "noah.kim@example.com",
+   "phone": "(206) 555-0147",
+   "notes": "Demo booking",
+   "waiver": true,
+   "status": "confirmed",
+   "payment": {
+    "method": "pay_at_class",
+    "status": "unpaid",
+    "amount": 375
+   },
+   "total": 375,
+   "createdAt": "2026-12-04T22:18:02Z",
+   "cancelledAt": null
+  },
+  {
+   "ref": "NN-DEMO39",
+   "sessionId": "s1057",
+   "guests": 2,
+   "name": "Lena Fischer",
+   "email": "lena.fischer@example.com",
+   "phone": "(206) 555-0148",
+   "notes": "Demo booking",
+   "waiver": true,
+   "status": "confirmed",
+   "payment": {
+    "method": "pay_at_class",
+    "status": "unpaid",
+    "amount": 250
+   },
+   "total": 250,
+   "createdAt": "2026-12-04T22:18:02Z",
+   "cancelledAt": null
+  },
+  {
+   "ref": "NN-DEMO40",
+   "sessionId": "s1057",
+   "guests": 4,
+   "name": "Tom Nguyen",
+   "email": "tom.nguyen@example.com",
+   "phone": "(206) 555-0149",
+   "notes": "Demo booking. One guest is vegetarian.",
+   "waiver": true,
+   "status": "confirmed",
+   "payment": {
+    "method": "pay_at_class",
+    "status": "unpaid",
+    "amount": 500
+   },
+   "total": 500,
+   "createdAt": "2026-12-04T22:18:02Z",
+   "cancelledAt": null
+  },
+  {
+   "ref": "NN-DEMO41",
+   "sessionId": "s1060",
+   "guests": 2,
+   "name": "Grace Miller",
+   "email": "grace.miller@example.com",
+   "phone": "(206) 555-0150",
+   "notes": "Demo booking",
+   "waiver": true,
+   "status": "confirmed",
+   "payment": {
+    "method": "pay_at_class",
+    "status": "unpaid",
+    "amount": 290
+   },
+   "total": 290,
+   "createdAt": "2026-12-04T22:18:02Z",
+   "cancelledAt": null
+  },
+  {
+   "ref": "NN-DEMO42",
+   "sessionId": "s1060",
+   "guests": 4,
+   "name": "Aiden Wong",
+   "email": "aiden.wong@example.com",
+   "phone": "(206) 555-0151",
+   "notes": "Demo booking",
+   "waiver": true,
+   "status": "confirmed",
+   "payment": {
+    "method": "pay_at_class",
+    "status": "unpaid",
+    "amount": 580
+   },
+   "total": 580,
+   "createdAt": "2026-12-04T22:18:02Z",
+   "cancelledAt": null
+  },
+  {
+   "ref": "NN-DEMO43",
+   "sessionId": "s1062",
+   "guests": 4,
+   "name": "Jamie Rivera",
+   "email": "jamie.rivera@example.com",
+   "phone": "(206) 555-0152",
+   "notes": "Demo booking. One guest is vegetarian.",
+   "waiver": true,
+   "status": "confirmed",
+   "payment": {
+    "method": "pay_at_class",
+    "status": "unpaid",
+    "amount": 500
+   },
+   "total": 500,
+   "createdAt": "2026-12-04T22:18:02Z",
+   "cancelledAt": null
+  }
+ ]
+}
